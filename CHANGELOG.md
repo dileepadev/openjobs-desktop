@@ -13,6 +13,21 @@ Changes are organized into the following categories:
 
 - Changes for the next release are available in development branches.
 
+## [v1.0.0] - 2026-12-31
+
+### Added - v1.0.0
+
+- First tagged release of OpenJobs Desktop Application on GitHub. The project was first released on October 19, 2020.
+- Desktop dashboard for finding low-data traffic services, based on data structures.
+
+### Changed - v1.0.0
+
+- Clean re-upload to new GitHub account for migration purposes.
+
+### Fixed - v1.0.0
+
+- Minor compatibility fixes to ensure the project runs correctly in the current environment.
+
 <!-- e.g., -->
 <!-- Unreleased -->
 <!-- v2.0.0 -->
@@ -21,3 +36,4 @@ Changes are organized into the following categories:
 <!-- v0.0.1 -->
 
 [Unreleased]: https://github.com/dileepadev/openjobs-desktop/branches
+[v1.0.0]: https://github.com/dileepadev/openjobs-desktop/releases/tag/v1.0.0
