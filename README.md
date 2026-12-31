@@ -1,4 +1,4 @@
-# OpenJobs Desktop Appilcation
+# OpenJobs Desktop Application
 
 ![GitHub repo size](https://img.shields.io/github/repo-size/dileepadev/openjobs-desktop?color=red&label=repository%20size)
 ![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/dileepadev/openjobs-desktop?color=red)
@@ -9,7 +9,7 @@
 
 ## ✨ About
 
-The **OpenJobs Desktop Appilcation** helps to manage data congestion and find the best low-data traffic services. This concept is built on data structures. This alpha release does not include the complete requirements and interface. **This project has been developed as an open source for educational purposes.**
+The **OpenJobs Desktop Application** helps to manage data congestion and find the best low-data traffic services. This concept is built on data structures. This alpha release does not include the complete requirements and interface. **This project has been developed as an open source for educational purposes.**
 
 ![Preview Image](https://dileepadev.github.io/images/openjobs-desktop/preview.png)
 
@@ -31,6 +31,7 @@ Initial release date - October 19, 2020
 >
 > **Initial release date:** October 19, 2020  
 > **Migration date:** December 28, 2025  
+> **First tagged release (v1.0.0):** December 31, 2026  
 > **Last review date:** December 31, 2025
 
 ## 💡 Deployment
